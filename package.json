@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npx @cloudflare/next-on-pages",
+    "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "next lint",
     "db:migrate:local": "wrangler d1 execute food-db --local --file=schema.sql",
     "db:migrate:remote": "wrangler d1 execute food-db --remote --file=schema.sql",
     "db:query:local": "wrangler d1 execute food-db --local --command"
