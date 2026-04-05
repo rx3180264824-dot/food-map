@@ -1,0 +1,29 @@
+# ================================================================
+# Cloudflare Pages + Workers 配置文件
+# 文档：https://developers.cloudflare.com/workers/wrangler/configuration/
+# ================================================================
+
+name = "food-map"
+compatibility_date = "2024-09-23"
+
+# Next.js on Cloudflare Pages 需要的兼容性标志
+compatibility_flags = ["nodejs_compat"]
+
+# @cloudflare/next-on-pages 的产物目录，wrangler pages deploy 时免填参数
+pages_build_output_dir = ".vercel/output/static"
+
+# ── D1 数据库绑定 ────────────────────────────────────────────
+# binding：代码中通过 env.DB 访问
+# database_name：在 Cloudflare Dashboard 显示的名称
+# database_id：执行 `wrangler d1 create <name>` 后复制过来
+[[d1_databases]]
+binding      = "DB"
+database_name = "food-db"
+database_id  = "a5e1534f-0670-4757-9bfa-aa85d96885cf"
+
+# ── R2 对象存储绑定 ──────────────────────────────────────────
+# binding：代码中通过 env.BUCKET 访问
+# bucket_name：执行 `wrangler r2 bucket create <name>` 后填入
+[[r2_buckets]]
+binding     = "BUCKET"
+bucket_name = "food-image"

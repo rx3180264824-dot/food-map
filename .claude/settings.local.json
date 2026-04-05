@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r D:/CdoeWorkSpace/food-map-temp/. D:/CdoeWorkSpace/food-map/)",
+      "Bash(rm -rf D:/CdoeWorkSpace/food-map-temp)",
+      "Bash(npx shadcn@latest add dialog sheet)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest add sonner)",
+      "Bash(npx shadcn@latest add input)",
+      "Bash(npx wrangler:*)",
+      "Bash(npx shadcn@latest add textarea label --legacy-peer-deps)",
+      "Bash(npx shadcn@latest add textarea label)"
+    ]
+  }
+}
